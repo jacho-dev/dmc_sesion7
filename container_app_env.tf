@@ -52,4 +52,4 @@ resource "azurerm_container_app" "aca_01" {
       #template[0].container[0].image
     ]
   }
-}*/
+}.*/
